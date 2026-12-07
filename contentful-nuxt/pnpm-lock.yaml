@@ -12,8 +12,8 @@ importers:
         specifier: ^16.3.0
         version: 16.6.10
       '@ninetailed/experience.js':
-        specifier: 7.7.0
-        version: 7.7.0(@faker-js/faker@7.6.0)(@types/dlv@1.1.5)
+        specifier: 7.27.1
+        version: 7.27.1(@types/dlv@1.1.5)
       '@ninetailed/experience.js-plugin-google-tagmanager':
         specifier: 7.7.0
         version: 7.7.0(@faker-js/faker@7.6.0)(@types/dlv@1.1.5)
@@ -702,6 +702,9 @@ packages:
     resolution: {integrity: sha512-rgR9yxSaAJ+bcsi/XroT/S2AfPiIWloXAnrdfYSCms9ivVju0ishu/wW0J21Ho6+ZOR1r7RyeRbjiRuF87ix5Q==}
     engines: {node: '>=20'}
 
+  '@ninetailed/experience.js-plugin-analytics@7.27.1':
+    resolution: {integrity: sha512-We/4y83EvgSVYbran2fA+zGyZLx30qTYi/BgTlGGDyYUSixtsBuGtnMPaJXTTuZKrUOsewqFPpK0X8MqtfYG0w==}
+
   '@ninetailed/experience.js-plugin-analytics@7.7.0':
     resolution: {integrity: sha512-qWpk8mNAa5YGQuoSqXuqBdz1zB6s/qXP2ouwyUszEA4CdV8ZagADC3EhTstOvpu8iOvDPTvUTQxqqrO6C/Vtqg==}
 
@@ -717,6 +720,9 @@ packages:
   '@ninetailed/experience.js-preview-bridge@7.7.0':
     resolution: {integrity: sha512-8z5+oa63zd1CWhaGX0JjtyAVHlWUUbng7tCNz2bVqR5M/KgvX4vHiJuFhEKZxXtTygvjShyLfKc3bOuQBoidhw==}
 
+  '@ninetailed/experience.js-shared@7.27.1':
+    resolution: {integrity: sha512-qXX/I/V0aLAlwO9752EcYuowqqcppSH536Iwv39l9AnW37w8d7i8foDnbtpkX+V7UXq7qrJIM46tUxLmm6edxw==}
+
   '@ninetailed/experience.js-shared@7.7.0':
     resolution: {integrity: sha512-93b5E+rNmj5lIT53n5GisM028Emt/Dp7At/bxPxkamBYZcOLQS1QMv3LuzcUKtoZ24sbd2Thz/X2bUX3+lQhmA==}
 
@@ -725,6 +731,9 @@ packages:
 
   '@ninetailed/experience.js-utils@7.7.0':
     resolution: {integrity: sha512-GZBE1JZjtTMluiR5Rcgidy1Ea9Sj9ScDKZiwy3FKzWZc6gLoO9W+mj9Yz3hi2e7kSw+SEjFt/PK4fC5f/8LaqQ==}
+
+  '@ninetailed/experience.js@7.27.1':
+    resolution: {integrity: sha512-Esq85U4CUuIV0szEPjYPR84DH90Ae1kmBK31O85cfIMdD7Jx5OEjza+Lsc21U3aEAeEwk5FcZ0OwpFNtw44Pmg==}
 
   '@ninetailed/experience.js@7.7.0':
     resolution: {integrity: sha512-ljDVe2ujy99b+6V5VstCiLjiHZh/IbNHG4t2TP82EmitnpZQVpRbWL5X53aohtNYeHgp4BL9J2qkTukNMty8fg==}
@@ -2105,6 +2114,9 @@ packages:
 
   diary@0.4.4:
     resolution: {integrity: sha512-CTIivFihV6Y0gik2Y9HIOoB9hnUEPej5z4lkSMkmGBZSdUhjfYB7qtLVCHWr0g2RwtR98prF8aFdUaeth0kVgg==}
+
+  diary@0.4.5:
+    resolution: {integrity: sha512-dUtG/AVG5bt9Mi+23TgTvjZ0NDJaszjs1GpYooM5cbEzk2xoqdvxCOlVw0xkenQXZw/DFxp23tj5VkP6YmlRmw==}
 
   dlv@1.1.3:
     resolution: {integrity: sha512-+HlytyjlPKnIG8XuRG8WvmBP8xs8P71y+SKKS6ZXWoEgLuePxtDoUEiH7WkdePWrQ5JBpE6aoVqfZfJUQkjXwA==}
@@ -3860,6 +3872,10 @@ packages:
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
+  uuid@11.1.1:
+    resolution: {integrity: sha512-vIYxrBCC/N/K+Js3qSN88go7kIfNPssr/hHCesKCQNAjmgvYS2oqr69kIufEG+O4+PfezOH4EbIeHCfFov8ZgQ==}
+    hasBin: true
+
   uuid@9.0.0:
     resolution: {integrity: sha512-MXcSTerfPa4uqyzStbRoTgt5XIe3x5+42+q1sDuy3R5MDk66URdLMOZe5aPX/SQd+kuYAh0FdP/pO28IkQyTeg==}
     deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
@@ -4738,6 +4754,15 @@ snapshots:
       '@modelcontextprotocol/core': 2.4.0
       zod: 4.6.7
 
+  '@ninetailed/experience.js-plugin-analytics@7.27.1(@types/dlv@1.1.5)':
+    dependencies:
+      '@ninetailed/experience.js-shared': 7.27.1
+      analytics: 0.8.1(@types/dlv@1.1.5)
+      zod: 4.6.7
+    transitivePeerDependencies:
+      - '@types/dlv'
+      - encoding
+
   '@ninetailed/experience.js-plugin-analytics@7.7.0(@faker-js/faker@7.6.0)(@types/dlv@1.1.5)':
     dependencies:
       '@anatine/zod-mock': 3.8.1(@faker-js/faker@7.6.0)
@@ -4794,6 +4819,18 @@ snapshots:
       - '@types/dlv'
       - encoding
 
+  '@ninetailed/experience.js-shared@7.27.1':
+    dependencies:
+      async-retry: 1.3.3
+      diary: 0.4.5
+      i18n-iso-countries: 7.5.0
+      jest-fetch-mock: 3.0.3
+      murmurhash-js: 1.0.0
+      ts-toolbelt: 9.6.0
+      zod: 4.6.7
+    transitivePeerDependencies:
+      - encoding
+
   '@ninetailed/experience.js-shared@7.7.0(@faker-js/faker@7.6.0)':
     dependencies:
       '@anatine/zod-mock': 3.8.1(@faker-js/faker@7.6.0)
@@ -4831,6 +4868,16 @@ snapshots:
       zod: 3.23.0
     transitivePeerDependencies:
       - '@faker-js/faker'
+      - '@types/dlv'
+      - encoding
+
+  '@ninetailed/experience.js@7.27.1(@types/dlv@1.1.5)':
+    dependencies:
+      '@ninetailed/experience.js-plugin-analytics': 7.27.1(@types/dlv@1.1.5)
+      '@ninetailed/experience.js-shared': 7.27.1
+      analytics: 0.8.1(@types/dlv@1.1.5)
+      uuid: 11.1.1
+    transitivePeerDependencies:
       - '@types/dlv'
       - encoding
 
@@ -6492,6 +6539,8 @@ snapshots:
 
   diary@0.4.4: {}
 
+  diary@0.4.5: {}
+
   dlv@1.1.3: {}
 
   dom-serializer@2.0.0:
@@ -6663,7 +6712,7 @@ snapshots:
 
   fast-npm-meta@2.2.0:
     dependencies:
-      cac: 7.0.0
+      cac: 7.1.1
 
   fast-string-truncated-width@3.0.3: {}
 
@@ -6678,10 +6727,6 @@ snapshots:
   fastq@1.20.1:
     dependencies:
       reusify: 1.1.0
-
-  fdir@6.5.0(picomatch@4.0.4):
-    optionalDependencies:
-      picomatch: 4.0.4
 
   fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
@@ -7122,7 +7167,7 @@ snapshots:
   local-pkg@2.0.0:
     dependencies:
       mlly: 1.8.2
-      pkg-types: 2.3.1
+      pkg-types: 2.4.0
       quansync: 1.0.0
 
   lodash.isplainobject@4.0.6: {}
@@ -7153,9 +7198,9 @@ snapshots:
 
   magicast@0.5.5:
     dependencies:
-      '@babel/parser': 7.29.7
-      '@babel/types': 7.29.7
-      source-map-js: 1.2.1
+      '@babel/parser': 7.29.17
+      '@babel/types': 7.29.17
+      source-map-js: 1.3.0
 
   math-intrinsics@1.1.0: {}
 
@@ -8172,8 +8217,8 @@ snapshots:
 
   tinyglobby@0.2.17:
     dependencies:
-      fdir: 6.5.0(picomatch@4.0.4)
-      picomatch: 4.0.4
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
 
   to-regex-range@5.0.1:
     dependencies:
@@ -8299,7 +8344,7 @@ snapshots:
   unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.70.0)(vite@8.4.1):
     dependencies:
       '@jridgewell/remapping': 2.3.5
-      '@rolldown/pluginutils': 1.0.1
+      '@rolldown/pluginutils': 1.1.1
       picomatch: 4.0.7
       webpack-virtual-modules: 0.6.2
     optionalDependencies:
@@ -8384,6 +8429,8 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
+  uuid@11.1.1: {}
+
   uuid@9.0.0: {}
 
   verkit@0.5.0: {}
@@ -8438,7 +8485,7 @@ snapshots:
       exsolve: 1.2.0
       magic-string: 1.4.5
       pathe: 2.0.3
-      source-map-js: 1.2.1
+      source-map-js: 1.3.0
       vite: 8.4.1(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)
       vue: 3.5.38
 
